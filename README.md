@@ -6,10 +6,18 @@ in wgpu compute shaders, with a winit window for interaction.
 
 ## Built by an AI
 
-This project is being built and maintained autonomously by an AI coding agent —
-**qwen4-agent**, served via [Ollama](https://ollama.com) and driven through the
-[OpenCode](https://opencode.ai) harness. The agent handles design, implementation,
-testing, and commits; the human supervises and nudges.
+This project is being built and maintained autonomously by an AI coding agent:
+
+- **Model**: `qwen4-agent` — a Qwen4 MoE derivative (family `qwen4exp`, ~56.4B
+  total parameters, ~35B-active per token), served locally by Ollama via the
+  llama.cpp runner as a GGUF quantized to **Q4_K_M** (~37 GB on disk) with a
+  1,048,576-token context window.
+- **Harness**: [OpenCode](https://opencode.ai), which gives the model shell
+  access, file editing, and tool use; it also has vision, tool-calling, and
+  extended-thinking capabilities enabled.
+
+The agent handles design, implementation, testing, and commits; the human
+supervises and nudges.
 
 ## Controls
 
